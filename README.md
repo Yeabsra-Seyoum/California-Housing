@@ -1,7 +1,7 @@
 ## Team Members
 
-| No. | Name                  | University ID | Role |
-| --- | --------------------- | ------------- | ---- |
+| No. | Name                  | University ID |
+| --- | --------------------- | ------------- |
 | 1   | Anania Girma          | UGR/1373/16   |
 | 2   | Natnael Habteselassie | UGR/5666/16   |
 | 3   | Mihret Tena           | UGR/4204/16   |
